@@ -1,0 +1,73 @@
+COHORT_NAME,STAGE_NAME,ACTUAL_CLASS,PRED_CLASS,N_STUDENTS
+All records,Majority,Dropout,Dropout,0
+All records,Majority,Dropout,Enrolled,0
+All records,Majority,Dropout,Graduate,1421
+All records,Majority,Enrolled,Dropout,0
+All records,Majority,Enrolled,Enrolled,0
+All records,Majority,Enrolled,Graduate,794
+All records,Majority,Graduate,Dropout,0
+All records,Majority,Graduate,Enrolled,0
+All records,Majority,Graduate,Graduate,2209
+All records,Admission,Dropout,Dropout,633
+All records,Admission,Dropout,Enrolled,7
+All records,Admission,Dropout,Graduate,781
+All records,Admission,Enrolled,Dropout,311
+All records,Admission,Enrolled,Enrolled,1
+All records,Admission,Enrolled,Graduate,482
+All records,Admission,Graduate,Dropout,369
+All records,Admission,Graduate,Enrolled,1
+All records,Admission,Graduate,Graduate,1839
+All records,Semester 1,Dropout,Dropout,1023
+All records,Semester 1,Dropout,Enrolled,100
+All records,Semester 1,Dropout,Graduate,298
+All records,Semester 1,Enrolled,Dropout,303
+All records,Semester 1,Enrolled,Enrolled,123
+All records,Semester 1,Enrolled,Graduate,368
+All records,Semester 1,Graduate,Dropout,160
+All records,Semester 1,Graduate,Enrolled,48
+All records,Semester 1,Graduate,Graduate,2001
+All records,Semester 2,Dropout,Dropout,1040
+All records,Semester 2,Dropout,Enrolled,160
+All records,Semester 2,Dropout,Graduate,221
+All records,Semester 2,Enrolled,Dropout,252
+All records,Semester 2,Enrolled,Enrolled,219
+All records,Semester 2,Enrolled,Graduate,323
+All records,Semester 2,Graduate,Dropout,108
+All records,Semester 2,Graduate,Enrolled,63
+All records,Semester 2,Graduate,Graduate,2038
+Evaluated both terms,Majority,Dropout,Dropout,0
+Evaluated both terms,Majority,Dropout,Enrolled,0
+Evaluated both terms,Majority,Dropout,Graduate,1119
+Evaluated both terms,Majority,Enrolled,Dropout,0
+Evaluated both terms,Majority,Enrolled,Enrolled,0
+Evaluated both terms,Majority,Enrolled,Graduate,765
+Evaluated both terms,Majority,Graduate,Dropout,0
+Evaluated both terms,Majority,Graduate,Enrolled,0
+Evaluated both terms,Majority,Graduate,Graduate,2134
+Evaluated both terms,Admission,Dropout,Dropout,532
+Evaluated both terms,Admission,Dropout,Enrolled,5
+Evaluated both terms,Admission,Dropout,Graduate,582
+Evaluated both terms,Admission,Enrolled,Dropout,299
+Evaluated both terms,Admission,Enrolled,Enrolled,1
+Evaluated both terms,Admission,Enrolled,Graduate,465
+Evaluated both terms,Admission,Graduate,Dropout,354
+Evaluated both terms,Admission,Graduate,Enrolled,1
+Evaluated both terms,Admission,Graduate,Graduate,1779
+Evaluated both terms,Semester 1,Dropout,Dropout,741
+Evaluated both terms,Semester 1,Dropout,Enrolled,100
+Evaluated both terms,Semester 1,Dropout,Graduate,278
+Evaluated both terms,Semester 1,Enrolled,Dropout,279
+Evaluated both terms,Semester 1,Enrolled,Enrolled,123
+Evaluated both terms,Semester 1,Enrolled,Graduate,363
+Evaluated both terms,Semester 1,Graduate,Dropout,103
+Evaluated both terms,Semester 1,Graduate,Enrolled,48
+Evaluated both terms,Semester 1,Graduate,Graduate,1983
+Evaluated both terms,Semester 2,Dropout,Dropout,760
+Evaluated both terms,Semester 2,Dropout,Enrolled,160
+Evaluated both terms,Semester 2,Dropout,Graduate,199
+Evaluated both terms,Semester 2,Enrolled,Dropout,229
+Evaluated both terms,Semester 2,Enrolled,Enrolled,219
+Evaluated both terms,Semester 2,Enrolled,Graduate,317
+Evaluated both terms,Semester 2,Graduate,Dropout,61
+Evaluated both terms,Semester 2,Graduate,Enrolled,63
+Evaluated both terms,Semester 2,Graduate,Graduate,2010

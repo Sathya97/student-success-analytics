@@ -1,0 +1,12 @@
+PERIOD_KEY,PROGRESS_GROUP,SORT_ORDER,GROUP_N,OUTCOME,OUTCOME_N,SHARE_PCT
+all,All students,1,4424,Graduate,2209,49.9
+all,All students,1,4424,Enrolled,794,17.9
+all,All students,1,4424,Dropout,1421,32.1
+first_semester_progress,Approved all enrolled units,1,1728,Dropout,151,8.7
+first_semester_progress,Approved half or more,2,1668,Dropout,474,28.4
+first_semester_progress,Approved fewer than half,3,310,Dropout,226,72.9
+first_semester_progress,Approved none of the enrolled units,4,538,Dropout,493,91.6
+second_semester_progress,Approved all enrolled units,1,1589,Dropout,94,5.9
+second_semester_progress,Approved half or more,2,1621,Dropout,374,23.1
+second_semester_progress,Approved fewer than half,3,344,Dropout,226,65.7
+second_semester_progress,Approved none of the enrolled units,4,690,Dropout,650,94.2
